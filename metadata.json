@@ -1,0 +1,6 @@
+{
+  "name": "Brewbox - Modern Coffee & Gifting",
+  "description": "Artisan specialty coffee, signature brews, ceremonial matcha, and curated coffee gift collections for modern coffee enthusiasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

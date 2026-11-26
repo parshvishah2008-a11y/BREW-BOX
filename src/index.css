@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", sans-serif;
+  --color-cream: #FAF5E8;
+  --color-cream-soft: #FDFCFA;
+  --color-cream-dark: #EFE4CA;
+  --color-charcoal: #191919;
+  --color-charcoal-soft: #242424;
+  --color-coffee: #8A573C;
+  --color-coffee-dark: #5C3824;
+  --color-caramel: #C9A992;
+  --color-lime-accent: #A3E635;
+  --color-lime-vibrant: #84CC16;
+}
+
+/* Custom scrollbar and smooth baseline */
+html {
+  background-color: #FAF5E8;
+  color: #191919;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: #A3E635;
+  color: #191919;
+}
