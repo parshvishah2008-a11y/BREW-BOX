@@ -1,10 +1,37 @@
 import { MenuItem, GiftItem, CafeLocation } from '../types';
+import heroCoffeeImg from '../assets/images/brewbox_hero_coffee_1793884700095.jpg';
+import velvetSpanishLatteImg from '../assets/images/velvet_spanish_latte_1793884701131.jpg';
+import matchaMoonImg from '../assets/images/matcha_moon_drink_1793884702887.jpg';
+import giftHamperImg from '../assets/images/coffee_gift_hamper_1793884703519.jpg';
+import digitalGiftCardImg from '../assets/images/brewbox_digital_gift_card_1795689996226.jpg';
 import artisanCortadoImg from '../assets/images/artisan_cortado_ig.jpg';
 
-export const HERO_IMAGE = '/src/assets/images/brewbox_hero_coffee_1793884700095.jpg';
-export const VELVET_SPANISH_LATTE_IMG = '/src/assets/images/velvet_spanish_latte_1793884701131.jpg';
-export const MATCHA_MOON_IMG = '/src/assets/images/matcha_moon_drink_1793884702887.jpg';
-export const GIFT_HAMPER_IMG = '/src/assets/images/coffee_gift_hamper_1793884703519.jpg';
+import icedColdBrewImg from '../assets/images/coffee_1517701550927-30cf4ba1dba5.jpg';
+import pistachioLatteImg from '../assets/images/coffee_1541167760496-1628856ab772.jpg';
+import midnightMochaImg from '../assets/images/coffee_1572442388796-11668a67e53d.jpg';
+import citrusEspressoImg from '../assets/images/coffee_1514432324607-a09d9b4aefdd.jpg';
+import saigonSilkImg from '../assets/images/coffee_1461023058943-07fcbe16d735.jpg';
+import espressoAffairImg from '../assets/images/coffee_1511920170033-f8396924c348.jpg';
+import hotLatteImg from '../assets/images/coffee_1534778101976-62847782c213.jpg';
+import pouroverImg from '../assets/images/coffee_1495474472287-4d71bcdd2085.jpg';
+import flatWhiteImg from '../assets/images/coffee_1577968897966-3d4325b36b61.jpg';
+import americanoImg from '../assets/images/coffee_1509785307050-d4066910ec1e.jpg';
+import affogatoImg from '../assets/images/coffee_1592663527359-cf6642f54cff.jpg';
+import ceremonialMatchaImg from '../assets/images/coffee_1536256263959-770b48d82b0a.jpg';
+import almondBriocheImg from '../assets/images/coffee_1509440159596-0249088772ff.jpg';
+import croissantImg from '../assets/images/coffee_1555507036-ab1f4038808a.jpg';
+import cookieImg from '../assets/images/coffee_1499636136210-6f4ee915583e.jpg';
+import avocadoTartineImg from '../assets/images/coffee_1525351484163-7529414344d8.jpg';
+import metalGiftCardImg from '../assets/images/coffee_1549465220-1a8b9238cd48.jpg';
+import samplerKitImg from '../assets/images/coffee_1559056199-641a0ac8b55e.jpg';
+import tumblerImg from '../assets/images/coffee_1517256064527-09c73fc73e38.jpg';
+import bandraCafeImg from '../assets/images/coffee_1554118811-1e0d58224f24.jpg';
+import delhiCafeImg from '../assets/images/coffee_1501339847302-ac426a4a7cbb.jpg';
+
+export const HERO_IMAGE = heroCoffeeImg;
+export const VELVET_SPANISH_LATTE_IMG = velvetSpanishLatteImg;
+export const MATCHA_MOON_IMG = matchaMoonImg;
+export const GIFT_HAMPER_IMG = giftHamperImg;
 
 export const MENU_ITEMS: MenuItem[] = [
   // --- Signature Brews ---
@@ -32,7 +59,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: 'Slow-dripped cold brew crowned with a whipped Himalayan pink salt caramel cold foam that slowly cascades through the glass.',
     price: 360,
-    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80',
+    image: icedColdBrewImg,
     badge: 'Signature',
     caffeine: 'High',
     temperature: 'Iced',
@@ -49,7 +76,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: 'Roasted Sicilian pistachio paste micro-frothed with velvety milk and layered over an intense shot of dark espresso.',
     price: 380,
-    image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80',
+    image: pistachioLatteImg,
     badge: 'Signature',
     caffeine: 'Medium',
     temperature: 'Both',
@@ -83,7 +110,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: '70% single-origin Kerala dark cocoa ganache melted into a double espresso and textured oat milk.',
     price: 350,
-    image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80',
+    image: midnightMochaImg,
     badge: 'Bestseller',
     caffeine: 'High',
     temperature: 'Both',
@@ -100,7 +127,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: 'Sparkling artisanal Indian tonic water infused with cold-pressed Nagpur orange oils and topped with an espresso float.',
     price: 320,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+    image: citrusEspressoImg,
     badge: 'Seasonal',
     caffeine: 'High',
     temperature: 'Iced',
@@ -117,7 +144,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: 'Intense slow-dripped Indian Robusta-Arabica blend poured over thick artisanal sweetened condensed milk and crushed ice.',
     price: 310,
-    image: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80',
+    image: saigonSilkImg,
     badge: 'Popular',
     caffeine: 'High',
     temperature: 'Iced',
@@ -134,7 +161,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Signature Brews',
     description: 'Double espresso shaken vigorously over hand-cracked ice with Madagascar vanilla syrup and orange blossom bitters.',
     price: 290,
-    image: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80',
+    image: espressoAffairImg,
     badge: 'New',
     caffeine: 'High',
     temperature: 'Iced',
@@ -153,7 +180,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Hot Beverages',
     description: 'Silky micro-textured steamed milk with delicate condensed milk swirl and rich espresso.',
     price: 310,
-    image: 'https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80',
+    image: hotLatteImg,
     badge: 'Bestseller',
     caffeine: 'Medium',
     temperature: 'Hot',
@@ -170,7 +197,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Hot Beverages',
     description: 'Artisanal manual drip extraction celebrating floral aromatics and fruit acidity of rare micro-lot beans.',
     price: 280,
-    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80',
+    image: pouroverImg,
     caffeine: 'High',
     temperature: 'Hot',
     milkOptions: ['Black (Recommended)'],
@@ -186,7 +213,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Hot Beverages',
     description: 'Double shot of sweet espresso blended with velvety, micro-textured milk for a thin, glossy top layer.',
     price: 260,
-    image: 'https://images.unsplash.com/photo-1577968897966-3d4325b36b61?auto=format&fit=crop&w=800&q=80',
+    image: flatWhiteImg,
     caffeine: 'Medium',
     temperature: 'Hot',
     milkOptions: ['Whole Milk', 'Oat Milk (+₹40)', 'Almond Milk (+₹45)'],
@@ -218,7 +245,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Hot Beverages',
     description: 'Traditional 1/3 espresso, steamed milk, and dense airy foam infused with roasted Italian hazelnut.',
     price: 270,
-    image: 'https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80',
+    image: hotLatteImg,
     caffeine: 'Medium',
     temperature: 'Hot',
     milkOptions: ['Whole Milk', 'Oat Milk (+₹40)', 'Almond Milk (+₹45)'],
@@ -234,7 +261,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Hot Beverages',
     description: 'Two shots of rich espresso poured directly over filtered hot water, preserving the crema and sweet aroma.',
     price: 210,
-    image: 'https://images.unsplash.com/photo-1509785307050-d4066910ec1e?auto=format&fit=crop&w=800&q=80',
+    image: americanoImg,
     caffeine: 'High',
     temperature: 'Hot',
     milkOptions: ['Black', 'Side of Warm Milk (+₹20)'],
@@ -252,7 +279,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Cold Beverages',
     description: 'Slow-drip Phin brew filtered directly over sweetened condensed milk and served over crystal ice cubes.',
     price: 290,
-    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80',
+    image: icedColdBrewImg,
     badge: 'Popular',
     caffeine: 'High',
     temperature: 'Iced',
@@ -269,7 +296,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Cold Beverages',
     description: 'Double shot of hot, viscous espresso poured over a generous scoop of artisanal Madagascar vanilla bean gelato.',
     price: 310,
-    image: 'https://images.unsplash.com/photo-1592663527359-cf6642f54cff?auto=format&fit=crop&w=800&q=80',
+    image: affogatoImg,
     caffeine: 'Medium',
     temperature: 'Both',
     milkOptions: ['Artisan Dairy Gelato', 'Vegan Oat Gelato (+₹50)'],
@@ -285,7 +312,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Cold Beverages',
     description: 'Coarse-ground Arabica steeped in triple-filtered cold water for 18 hours for maximum smoothness and low acidity.',
     price: 260,
-    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80',
+    image: icedColdBrewImg,
     caffeine: 'High',
     temperature: 'Iced',
     milkOptions: ['Black', 'Splash of Oat Milk (+₹30)'],
@@ -301,7 +328,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Cold Beverages',
     description: 'Fever-Tree Mediterranean tonic water layered with fresh rosemary, lime slice, and a floating double shot.',
     price: 310,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+    image: citrusEspressoImg,
     caffeine: 'High',
     temperature: 'Iced',
     milkOptions: ['Clear Tonic (No Milk)'],
@@ -317,7 +344,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Cold Beverages',
     description: 'House-made vanilla syrup extracted from whole pods, shaken with chilled espresso and fresh creamy milk.',
     price: 320,
-    image: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80',
+    image: saigonSilkImg,
     caffeine: 'Medium',
     temperature: 'Iced',
     milkOptions: ['Whole Milk', 'Oat Milk (+₹40)', 'Almond Milk (+₹45)'],
@@ -352,7 +379,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Matcha',
     description: 'Pure ceremonial grade green tea whisked with cold mountain spring water and poured over rock ice.',
     price: 340,
-    image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=800&q=80',
+    image: ceremonialMatchaImg,
     caffeine: 'Medium',
     temperature: 'Iced',
     milkOptions: ['Pure Water (No Milk)'],
@@ -368,7 +395,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Matcha',
     description: 'Bright Japanese yuzu citrus puree with sparkling mineral water, topped with slow-poured cold whisked matcha.',
     price: 360,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+    image: citrusEspressoImg,
     badge: 'Seasonal',
     caffeine: 'Medium',
     temperature: 'Iced',
@@ -387,7 +414,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Protein Coffee',
     description: '18-hour cold brew blended with 24g ultra-filtered New Zealand grass-fed whey isolate, natural dates, and almond milk.',
     price: 380,
-    image: 'https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80',
+    image: icedColdBrewImg,
     badge: 'Bestseller',
     caffeine: 'High',
     temperature: 'Iced',
@@ -404,7 +431,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Protein Coffee',
     description: 'Double espresso blended with raw Kerala cacao, 26g chocolate whey isolate, Himalayan salt, and creamy milk.',
     price: 395,
-    image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=80',
+    image: midnightMochaImg,
     caffeine: 'High',
     temperature: 'Iced',
     milkOptions: ['Whole Milk', 'Oat Milk (+₹40)', 'Almond Milk'],
@@ -420,7 +447,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Protein Coffee',
     description: 'Stone-ground organic peanut butter, cold brew, plant-based pea protein (22g), banana, and cinnamon shake.',
     price: 390,
-    image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80',
+    image: pistachioLatteImg,
     badge: 'New',
     caffeine: 'Medium',
     temperature: 'Iced',
@@ -439,7 +466,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Quick Bites',
     description: 'Golden French brioche toast filled with artisanal roasted almond frangipane and toasted sliced almonds.',
     price: 260,
-    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80',
+    image: almondBriocheImg,
     badge: 'Popular',
     caffeine: 'Caffeine-Free',
     temperature: 'Both',
@@ -455,7 +482,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Quick Bites',
     description: '36-hour slow-fermented French butter lamination with 27 delicate flaky layers and honeycomb crumb.',
     price: 220,
-    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80',
+    image: croissantImg,
     caffeine: 'Caffeine-Free',
     temperature: 'Hot',
     milkOptions: [],
@@ -470,7 +497,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Quick Bites',
     description: 'Chewy brown butter cookie loaded with 72% dark chocolate chunks and finished with crunchy Maldon sea salt flakes.',
     price: 190,
-    image: 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80',
+    image: cookieImg,
     badge: 'Bestseller',
     caffeine: 'Low',
     temperature: 'Both',
@@ -486,7 +513,7 @@ export const MENU_ITEMS: MenuItem[] = [
     categoryName: 'Quick Bites',
     description: 'Thick toasted country sourdough topped with crushed Hass avocado, radish ribbons, chili flakes, and cold-pressed olive oil.',
     price: 340,
-    image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80',
+    image: avocadoTartineImg,
     caffeine: 'Caffeine-Free',
     temperature: 'Both',
     milkOptions: [],
@@ -521,7 +548,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Coffee Gift Boxes',
     description: 'Complete pour-over brewing kit with matte ceramic dripper, glass decanter, unbleached filters, and freshly roasted single-origin bag.',
     price: 2450,
-    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80',
+    image: pouroverImg,
     badge: 'Handcrafted',
     contents: [
       'Handmade Ceramic V60 Coffee Dripper (Matte Charcoal)',
@@ -538,7 +565,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Gift Cards',
     description: 'Instant digital gift card deliverable via WhatsApp or Email, redeemable across all Brewbox cafés and online menu orders.',
     price: 1000,
-    image: 'https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=800&q=80',
+    image: digitalGiftCardImg,
     badge: 'Popular',
     contents: [
       'Custom denomination: ₹500, ₹1,000, ₹2,500, or ₹5,000',
@@ -554,7 +581,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Gift Cards',
     description: 'Heavyweight matte-black metal gift card packaged in an embossed warm cream wax-sealed sleeve with handwritten calligraphy.',
     price: 2500,
-    image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80',
+    image: metalGiftCardImg,
     badge: 'Limited',
     contents: [
       'Heavy Matte Brass-Edged Membership & Gift Card',
@@ -570,7 +597,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Coffee Date Sets',
     description: 'Designed for pairs. Includes two matching ribbed handcrafted ceramic mugs, our smooth Saigon Silk drip set, and roasted chocolate almonds.',
     price: 2200,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+    image: citrusEspressoImg,
     badge: 'Popular',
     contents: [
       '2x 300ml Artisanal Hand-Throwned Ceramic Mugs',
@@ -587,7 +614,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Coffee Sampler Kits',
     description: 'Explore the terroir of Indian specialty coffee with four distinct 100g estate coffees roasted for varied brewing methods.',
     price: 1450,
-    image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80',
+    image: samplerKitImg,
     badge: 'Popular',
     contents: [
       '100g Chikmagalur Honey Arabica',
@@ -605,7 +632,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Reusable Tumblers & Mugs',
     description: 'Double-walled vacuum insulated 304 food-grade stainless steel tumbler. Keeps iced cold brews chilly for 14h and lattes steaming for 6h.',
     price: 1290,
-    image: 'https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=800&q=80',
+    image: tumblerImg,
     badge: 'Bestseller',
     contents: [
       '450ml Matte Black Insulated Tumbler',
@@ -622,7 +649,7 @@ export const GIFT_ITEMS: GiftItem[] = [
     collectionName: 'Reusable Tumblers & Mugs',
     description: 'Tactile stoneware mugs handmade by studio potters in Auroville, glazed in warm cream and unglazed raw clay foot.',
     price: 1550,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=80',
+    image: citrusEspressoImg,
     contents: [
       'Two 350ml handcrafted stoneware mugs',
       'Dishwasher and microwave safe',
@@ -672,7 +699,7 @@ export const CAFE_LOCATIONS: CafeLocation[] = [
     phone: '+91 22 2640 5566',
     hours: 'Mon – Sun: 8:00 AM – 11:30 PM',
     featured: true,
-    image: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80',
+    image: bandraCafeImg,
   },
   {
     id: 'del-hauz-khas',
@@ -683,7 +710,7 @@ export const CAFE_LOCATIONS: CafeLocation[] = [
     phone: '+91 11 4987 3210',
     hours: 'Mon – Sun: 8:30 AM – 10:30 PM',
     featured: false,
-    image: 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80',
+    image: delhiCafeImg,
   },
 ];
 
